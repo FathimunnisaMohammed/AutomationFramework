@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="CrossBrowserSuite">
+  <test name="Test">
+  <parameter name ="browser" value = "chrome"/>
+   <parameter name ="os" value = "windows"/>
+    <classes>
+      <class name="testCases.TC001_RegisterPage"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

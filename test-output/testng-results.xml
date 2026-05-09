@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-08T13:24:21 IST" name="Default suite" finished-at="2026-05-08T13:24:41 IST" duration-ms="19927">
+    <groups>
+    </groups>
+    <test started-at="2026-05-08T13:24:21 IST" name="Default test" finished-at="2026-05-08T13:24:41 IST" duration-ms="19927">
+      <class name="testCases.TC002_LoginTest">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC002_LoginTest@4d5d943d]" started-at="2026-05-08T13:24:21 IST" name="setUp" finished-at="2026-05-08T13:24:26 IST" duration-ms="5116" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verify_Login()[pri:0, instance:testCases.TC002_LoginTest@4d5d943d]" started-at="2026-05-08T13:24:26 IST" name="verify_Login" finished-at="2026-05-08T13:24:37 IST" duration-ms="10530" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_Login -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC002_LoginTest@4d5d943d]" started-at="2026-05-08T13:24:37 IST" name="tearDown" finished-at="2026-05-08T13:24:41 IST" duration-ms="4240" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC002_LoginTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
